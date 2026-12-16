@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Building cybersecurity projects and exploring security tools.<br><br>🌱 Pursuing Cybersecurity and learning ethical hacking.<br><br>💻 Skilled in Python, Linux, Networking, and Wireshark.<br><br>🎯 Passionate about problem-solving and network security.<br><br>🚀 Open to Cybersecurity internships and opportunities.
+🔭 Building cybersecurity projects and exploring security tools.<br>🌱 Pursuing Cybersecurity and learning ethical hacking.<br>💻 Skilled in Python, Linux, Networking, and Wireshark.<br>🎯 Passionate about problem-solving and network security.<br>🚀 Open to Cybersecurity internships and opportunities.
 
 
 ## 🌐 Socials:
